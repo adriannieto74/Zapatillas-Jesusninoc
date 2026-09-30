@@ -1,1 +1,0 @@
-Logro YOLO test
